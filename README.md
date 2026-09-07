@@ -9,5 +9,5 @@ Rendered from the procedural canvas source in `ClawdAnimatedStickers`
 Served over jsDelivr:
 
 ```
-https://cdn.jsdelivr.net/gh/hung-dx-amira/clawd-stickers@main/clawd-<name>.gif
+https://cdn.jsdelivr.net/gh/Z-zenos/clawd-stickers@main/clawd-<name>.gif
 ```
