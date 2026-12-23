@@ -1,0 +1,3896 @@
+[
+ {
+  "file": "clawd-backflip.gif",
+  "source": "original",
+  "title": "backflip",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-blink.gif",
+  "source": "original",
+  "title": "blink",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-brb.gif",
+  "source": "original",
+  "title": "brb",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-coffee.gif",
+  "source": "original",
+  "title": "coffee",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-commit.gif",
+  "source": "original",
+  "title": "commit",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-debug.gif",
+  "source": "original",
+  "title": "debug",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-deploy.gif",
+  "source": "original",
+  "title": "deploy",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-dropin.gif",
+  "source": "original",
+  "title": "dropin",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-glitch.gif",
+  "source": "original",
+  "title": "glitch",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-headphones.gif",
+  "source": "original",
+  "title": "headphones",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-hover.gif",
+  "source": "original",
+  "title": "hover",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-jump.gif",
+  "source": "original",
+  "title": "jump",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-liedown.gif",
+  "source": "original",
+  "title": "liedown",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-look.gif",
+  "source": "original",
+  "title": "look",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-merge.gif",
+  "source": "original",
+  "title": "merge",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-moonwalk.gif",
+  "source": "original",
+  "title": "moonwalk",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-nod.gif",
+  "source": "original",
+  "title": "nod",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-peek.gif",
+  "source": "original",
+  "title": "peek",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-plan.gif",
+  "source": "original",
+  "title": "plan",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-review.gif",
+  "source": "original",
+  "title": "review",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-rubberduck.gif",
+  "source": "original",
+  "title": "rubberduck",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-shrug.gif",
+  "source": "original",
+  "title": "shrug",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-sleep.gif",
+  "source": "original",
+  "title": "sleep",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-sneak.gif",
+  "source": "original",
+  "title": "sneak",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-standup.gif",
+  "source": "original",
+  "title": "standup",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-stretch.gif",
+  "source": "original",
+  "title": "stretch",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-sunglasses.gif",
+  "source": "original",
+  "title": "sunglasses",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-tests-fail.gif",
+  "source": "original",
+  "title": "tests fail",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-tests-pass.gif",
+  "source": "original",
+  "title": "tests pass",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-thinking.gif",
+  "source": "original",
+  "title": "thinking",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-tilt.gif",
+  "source": "original",
+  "title": "tilt",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-twostep.gif",
+  "source": "original",
+  "title": "twostep",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-typing.gif",
+  "source": "original",
+  "title": "typing",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-walk.gif",
+  "source": "original",
+  "title": "walk",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-wave.gif",
+  "source": "original",
+  "title": "wave",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-zoom.gif",
+  "source": "original",
+  "title": "zoom",
+  "author": "Z-zenos"
+ },
+ {
+  "file": "clawd-400/001_cook_veggies.gif",
+  "source": "clawd-400",
+  "title": "Chef flips veggies",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/002_cook_pancake.gif",
+  "source": "clawd-400",
+  "title": "Pancake flip",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/003_cook_egg.gif",
+  "source": "clawd-400",
+  "title": "Frying an egg",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/004_chef_arrives.gif",
+  "source": "clawd-400",
+  "title": "Chef hat drops on",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/005_stir_soup.gif",
+  "source": "clawd-400",
+  "title": "Stirring soup",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/006_vibe_headphones.gif",
+  "source": "clawd-400",
+  "title": "Headphone vibes",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/007_vibe_nod.gif",
+  "source": "clawd-400",
+  "title": "Headphone nod",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/008_phones_on.gif",
+  "source": "clawd-400",
+  "title": "Putting headphones on",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/009_astro_float.gif",
+  "source": "clawd-400",
+  "title": "Astronaut float",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/010_astro_spin.gif",
+  "source": "clawd-400",
+  "title": "Zero-g spin",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/011_astro_wave.gif",
+  "source": "clawd-400",
+  "title": "Astronaut wave",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/012_astro_planet.gif",
+  "source": "clawd-400",
+  "title": "Floating by a planet",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/013_astro_flag.gif",
+  "source": "clawd-400",
+  "title": "Flag on the moon",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/014_guitar_rock.gif",
+  "source": "clawd-400",
+  "title": "Electric guitar",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/015_guitar_solo.gif",
+  "source": "clawd-400",
+  "title": "Guitar solo",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/016_guitar_chill.gif",
+  "source": "clawd-400",
+  "title": "Acoustic strum",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/017_rock_jump.gif",
+  "source": "clawd-400",
+  "title": "Rock star jump",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/018_desk_typing.gif",
+  "source": "clawd-400",
+  "title": "Typing at the desk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/019_desk_think.gif",
+  "source": "clawd-400",
+  "title": "Thinking at the desk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/020_desk_coffee.gif",
+  "source": "clawd-400",
+  "title": "Coffee at the desk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/021_desk_flail.gif",
+  "source": "clawd-400",
+  "title": "Desk flail",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/022_read_glasses.gif",
+  "source": "clawd-400",
+  "title": "Reading with glasses",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/023_read_doze.gif",
+  "source": "clawd-400",
+  "title": "Dozing over a book",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/024_read_stack.gif",
+  "source": "clawd-400",
+  "title": "Reading by a book stack",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/025_armchair_arrive.gif",
+  "source": "clawd-400",
+  "title": "Hop into the armchair",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/026_walk_in.gif",
+  "source": "clawd-400",
+  "title": "Walking in",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/027_walk_out_door.gif",
+  "source": "clawd-400",
+  "title": "Out the door",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/028_stairs_climb.gif",
+  "source": "clawd-400",
+  "title": "Climbing stairs",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/029_teleport.gif",
+  "source": "clawd-400",
+  "title": "Spin teleport",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/030_space_drop.gif",
+  "source": "clawd-400",
+  "title": "Drop-in landing",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/031_stretch_tall.gif",
+  "source": "clawd-400",
+  "title": "Stretch hop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/032_bubble_wand.gif",
+  "source": "clawd-400",
+  "title": "Blowing bubbles",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/033_bubble_big.gif",
+  "source": "clawd-400",
+  "title": "One big bubble",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/034_tea_talk.gif",
+  "source": "clawd-400",
+  "title": "Tea and chatter",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/035_tea_sip.gif",
+  "source": "clawd-400",
+  "title": "Sip of tea",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/036_idea_bulb.gif",
+  "source": "clawd-400",
+  "title": "Idea!",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/037_idea_ding.gif",
+  "source": "clawd-400",
+  "title": "Lightbulb ding",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/038_fidget_spinner.gif",
+  "source": "clawd-400",
+  "title": "Fidget spinner",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/039_spinner_head.gif",
+  "source": "clawd-400",
+  "title": "Spinner on head",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/040_turn_around.gif",
+  "source": "clawd-400",
+  "title": "Turning around",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/041_dj_deck.gif",
+  "source": "clawd-400",
+  "title": "DJ at the decks",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/042_dj_vinyl.gif",
+  "source": "clawd-400",
+  "title": "Showing off a vinyl",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/043_soccer_keepy.gif",
+  "source": "clawd-400",
+  "title": "Keepy-uppy",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/044_soccer_header.gif",
+  "source": "clawd-400",
+  "title": "Header bounces",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/045_hardhat_hide.gif",
+  "source": "clawd-400",
+  "title": "Hiding under a hard hat",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/046_hardhat_wrench.gif",
+  "source": "clawd-400",
+  "title": "Wrench on the girder",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/047_girder_walk.gif",
+  "source": "clawd-400",
+  "title": "Girder stroll",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/048_picnic_basket.gif",
+  "source": "clawd-400",
+  "title": "Picnic basket walk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/049_pool_float.gif",
+  "source": "clawd-400",
+  "title": "Pool float",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/050_pool_peek.gif",
+  "source": "clawd-400",
+  "title": "Peeking over shades",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/051_sandboard.gif",
+  "source": "clawd-400",
+  "title": "Sandboarding",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/052_surf_wipeout.gif",
+  "source": "clawd-400",
+  "title": "Surf and wipeout",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/053_shades_drop.gif",
+  "source": "clawd-400",
+  "title": "Shades drop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/054_emo_joy_burst.gif",
+  "source": "clawd-400",
+  "title": "Bursting with joy",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/055_emo_happy_skip.gif",
+  "source": "clawd-400",
+  "title": "Happy skip",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/056_emo_victory_dance.gif",
+  "source": "clawd-400",
+  "title": "Victory dance",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/057_emo_hyper_bounce.gif",
+  "source": "clawd-400",
+  "title": "Bouncing off the walls",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/058_emo_excited_vibrate.gif",
+  "source": "clawd-400",
+  "title": "Vibrating with excitement",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/059_emo_wish_star.gif",
+  "source": "clawd-400",
+  "title": "Wishing on a star",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/060_emo_proud_chest.gif",
+  "source": "clawd-400",
+  "title": "Proud chest-out",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/061_emo_smug_shades.gif",
+  "source": "clawd-400",
+  "title": "Smug shades",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/062_emo_thumbs_up.gif",
+  "source": "clawd-400",
+  "title": "Thumbs up",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/063_emo_wink.gif",
+  "source": "clawd-400",
+  "title": "Cheeky wink",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/064_emo_ticklish.gif",
+  "source": "clawd-400",
+  "title": "Ticklish",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/065_emo_giggle.gif",
+  "source": "clawd-400",
+  "title": "Giggle",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/066_emo_laugh_roll.gif",
+  "source": "clawd-400",
+  "title": "Rolling with laughter",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/067_emo_self_hug.gif",
+  "source": "clawd-400",
+  "title": "Self hug",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/068_emo_blow_kiss.gif",
+  "source": "clawd-400",
+  "title": "Blowing a kiss",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/069_emo_lovestruck.gif",
+  "source": "clawd-400",
+  "title": "Love-struck",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/070_emo_heart_pound.gif",
+  "source": "clawd-400",
+  "title": "Pounding heart",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/071_emo_daydream.gif",
+  "source": "clawd-400",
+  "title": "Daydreaming",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/072_emo_awe.gif",
+  "source": "clawd-400",
+  "title": "In awe",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/073_emo_meditate.gif",
+  "source": "clawd-400",
+  "title": "Meditation calm",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/074_emo_calm_down.gif",
+  "source": "clawd-400",
+  "title": "Deep breaths",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/075_emo_jiayou.gif",
+  "source": "clawd-400",
+  "title": "Cheering sign",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/076_emo_nihao.gif",
+  "source": "clawd-400",
+  "title": "Hello wave",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/077_emo_high_five.gif",
+  "source": "clawd-400",
+  "title": "High five",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/078_emo_comfort.gif",
+  "source": "clawd-400",
+  "title": "Comforting a friend",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/079_emo_furious_stomp.gif",
+  "source": "clawd-400",
+  "title": "Furious stomp",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/080_emo_boiling.gif",
+  "source": "clawd-400",
+  "title": "Boiling over",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/081_emo_tantrum.gif",
+  "source": "clawd-400",
+  "title": "Tantrum",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/082_emo_grumpy_pout.gif",
+  "source": "clawd-400",
+  "title": "Grumpy pout",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/083_emo_puffed_cheeks.gif",
+  "source": "clawd-400",
+  "title": "Puffed cheeks",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/084_emo_jealous.gif",
+  "source": "clawd-400",
+  "title": "Jealous side-eye",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/085_emo_sulk_cloud.gif",
+  "source": "clawd-400",
+  "title": "Sulking under a cloud",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/086_emo_sob_fountain.gif",
+  "source": "clawd-400",
+  "title": "Sobbing fountains",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/087_emo_pretty_please.gif",
+  "source": "clawd-400",
+  "title": "Pretty please",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/088_emo_heartbreak.gif",
+  "source": "clawd-400",
+  "title": "Heartbreak",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/089_emo_lonely.gif",
+  "source": "clawd-400",
+  "title": "Lonely spotlight",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/090_emo_sad_shuffle.gif",
+  "source": "clawd-400",
+  "title": "Dejected shuffle",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/091_emo_gloom.gif",
+  "source": "clawd-400",
+  "title": "Gloomy aura",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/092_emo_bored_sigh.gif",
+  "source": "clawd-400",
+  "title": "Bored sigh",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/093_emo_impatient.gif",
+  "source": "clawd-400",
+  "title": "Impatient tapping",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/094_emo_shock_jump.gif",
+  "source": "clawd-400",
+  "title": "Shocked jump",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/095_emo_relieved.gif",
+  "source": "clawd-400",
+  "title": "Phew, relieved",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/096_emo_scared.gif",
+  "source": "clawd-400",
+  "title": "Scared shaking",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/097_emo_nervous_sweat.gif",
+  "source": "clawd-400",
+  "title": "Nervous sweat",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/098_emo_panic_circles.gif",
+  "source": "clawd-400",
+  "title": "Panic circles",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/099_emo_mind_blown.gif",
+  "source": "clawd-400",
+  "title": "Mind blown",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/100_emo_dizzy.gif",
+  "source": "clawd-400",
+  "title": "Dizzy",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/101_emo_confused.gif",
+  "source": "clawd-400",
+  "title": "Confused head tilt",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/102_emo_awkward.gif",
+  "source": "clawd-400",
+  "title": "Awkward silence",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/103_emo_cringe.gif",
+  "source": "clawd-400",
+  "title": "Cringe",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/104_emo_embarrassed.gif",
+  "source": "clawd-400",
+  "title": "Flustered",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/105_emo_sneeze.gif",
+  "source": "clawd-400",
+  "title": "Sneeze",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/106_emo_hiccup.gif",
+  "source": "clawd-400",
+  "title": "Hiccups",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/107_emo_facepalm.gif",
+  "source": "clawd-400",
+  "title": "Facepalm",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/108_emo_eye_roll.gif",
+  "source": "clawd-400",
+  "title": "Eye roll",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/109_emo_yawn.gif",
+  "source": "clawd-400",
+  "title": "Big yawn",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/110_emo_mood_swings.gif",
+  "source": "clawd-400",
+  "title": "Mood swings",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/111_emo_mischief.gif",
+  "source": "clawd-400",
+  "title": "Mischievous",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/112_emo_determined.gif",
+  "source": "clawd-400",
+  "title": "Determined",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/113_emo_shy.gif",
+  "source": "clawd-400",
+  "title": "Shy toe scuff",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/114_life_pizza_munch.gif",
+  "source": "clawd-400",
+  "title": "Pizza munch",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/115_life_donut_toss.gif",
+  "source": "clawd-400",
+  "title": "Donut ring toss",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/116_life_icecream_melt.gif",
+  "source": "clawd-400",
+  "title": "Melting ice cream",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/117_life_noodle_slurp.gif",
+  "source": "clawd-400",
+  "title": "Slurping noodles",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/118_life_boba_straw.gif",
+  "source": "clawd-400",
+  "title": "Boba crazy straw",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/119_life_burger_stack.gif",
+  "source": "clawd-400",
+  "title": "Burger stack",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/120_life_sushi_belt.gif",
+  "source": "clawd-400",
+  "title": "Conveyor sushi",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/121_life_watermelon_seeds.gif",
+  "source": "clawd-400",
+  "title": "Spitting melon seeds",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/122_life_popcorn_catch.gif",
+  "source": "clawd-400",
+  "title": "Popcorn catch",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/123_life_cake_strawberry.gif",
+  "source": "clawd-400",
+  "title": "Strawberry on top",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/124_life_apple_crunch.gif",
+  "source": "clawd-400",
+  "title": "Apple crunch",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/125_life_lemon_sour.gif",
+  "source": "clawd-400",
+  "title": "Sour lemon",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/126_life_soda_fizz.gif",
+  "source": "clawd-400",
+  "title": "Shaken soda",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/127_life_dumpling_steam.gif",
+  "source": "clawd-400",
+  "title": "Steamed dumplings",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/128_life_cereal_pour.gif",
+  "source": "clawd-400",
+  "title": "Cereal and milk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/129_life_toast_pop.gif",
+  "source": "clawd-400",
+  "title": "Toast pop catch",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/130_life_jelly_wobble.gif",
+  "source": "clawd-400",
+  "title": "Wobbly jelly",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/131_life_smoothie_blend.gif",
+  "source": "clawd-400",
+  "title": "Smoothie blender",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/132_life_fridge_raid.gif",
+  "source": "clawd-400",
+  "title": "Fridge raid",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/133_life_microwave_wait.gif",
+  "source": "clawd-400",
+  "title": "Microwave countdown",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/134_life_cookie_jar.gif",
+  "source": "clawd-400",
+  "title": "Cookie jar sneak",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/135_life_sweep_floor.gif",
+  "source": "clawd-400",
+  "title": "Sweeping up",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/136_life_vacuum.gif",
+  "source": "clawd-400",
+  "title": "Vacuuming",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/137_life_washer_watch.gif",
+  "source": "clawd-400",
+  "title": "Watching the washer",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/138_life_laundry_line.gif",
+  "source": "clawd-400",
+  "title": "Laundry line gust",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/139_life_wash_dishes.gif",
+  "source": "clawd-400",
+  "title": "Washing dishes",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/140_life_water_plant.gif",
+  "source": "clawd-400",
+  "title": "Watering a droopy plant",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/141_life_trash_out.gif",
+  "source": "clawd-400",
+  "title": "Taking out the trash",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/142_life_iron_shirt.gif",
+  "source": "clawd-400",
+  "title": "Ironing a shirt",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/143_life_feather_duster.gif",
+  "source": "clawd-400",
+  "title": "Dust cloud shake-off",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/144_life_window_wipe.gif",
+  "source": "clawd-400",
+  "title": "Window wipe & doodle",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/145_life_bubble_bath.gif",
+  "source": "clawd-400",
+  "title": "Bubble bath",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/146_life_brush_teeth.gif",
+  "source": "clawd-400",
+  "title": "Brushing teeth",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/147_life_bed_sleep.gif",
+  "source": "clawd-400",
+  "title": "Tucked in bed",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/148_life_alarm_snooze.gif",
+  "source": "clawd-400",
+  "title": "Snoozing the alarm",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/149_life_shower_sing.gif",
+  "source": "clawd-400",
+  "title": "Shower singing",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/150_life_hair_dryer.gif",
+  "source": "clawd-400",
+  "title": "Blow-dry",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/151_life_paint_easel.gif",
+  "source": "clawd-400",
+  "title": "Painting at the easel",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/152_life_photo_polaroid.gif",
+  "source": "clawd-400",
+  "title": "Polaroid snap",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/153_life_knit_scarf.gif",
+  "source": "clawd-400",
+  "title": "Knitting a scarf",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/154_life_fishing.gif",
+  "source": "clawd-400",
+  "title": "Gone fishing",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/155_life_video_game.gif",
+  "source": "clawd-400",
+  "title": "Gaming on the TV",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/156_life_piano.gif",
+  "source": "clawd-400",
+  "title": "Piano player",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/157_life_drums.gif",
+  "source": "clawd-400",
+  "title": "Drum kit",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/158_life_violin.gif",
+  "source": "clawd-400",
+  "title": "Violin serenade",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/159_life_karaoke.gif",
+  "source": "clawd-400",
+  "title": "Karaoke night",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/160_life_selfie.gif",
+  "source": "clawd-400",
+  "title": "Selfie poses",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/161_life_phone_call.gif",
+  "source": "clawd-400",
+  "title": "Phone call",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/162_life_post_letter.gif",
+  "source": "clawd-400",
+  "title": "Posting a letter",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/163_life_crossword.gif",
+  "source": "clawd-400",
+  "title": "Newspaper crossword",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/164_life_jigsaw.gif",
+  "source": "clawd-400",
+  "title": "Last jigsaw piece",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/165_life_yoyo.gif",
+  "source": "clawd-400",
+  "title": "Yo-yo tricks",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/166_life_kite.gif",
+  "source": "clawd-400",
+  "title": "Flying a kite",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/167_life_goldfish.gif",
+  "source": "clawd-400",
+  "title": "Goldfish bowl",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/168_life_feed_pet.gif",
+  "source": "clawd-400",
+  "title": "Feeding the pet",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/169_life_origami_crane.gif",
+  "source": "clawd-400",
+  "title": "Origami crane",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/170_life_carrot_pull.gif",
+  "source": "clawd-400",
+  "title": "Pulling a carrot",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/171_life_tv_remote.gif",
+  "source": "clawd-400",
+  "title": "Channel surfing",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/172_life_dice_roll.gif",
+  "source": "clawd-400",
+  "title": "Rolling dice",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/173_dev_laptop_front.gif",
+  "source": "clawd-400",
+  "title": "Laptop typing (front)",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/174_dev_terminal.gif",
+  "source": "clawd-400",
+  "title": "Terminal command",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/175_dev_log_scroll.gif",
+  "source": "clawd-400",
+  "title": "Watching the logs",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/176_dev_bug_squash.gif",
+  "source": "clawd-400",
+  "title": "Bug squash",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/177_dev_bug_hunt.gif",
+  "source": "clawd-400",
+  "title": "Bug hunt",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/178_dev_compile_bar.gif",
+  "source": "clawd-400",
+  "title": "Compiling...",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/179_dev_test_suite.gif",
+  "source": "clawd-400",
+  "title": "Tests go green",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/180_dev_deploy_rocket.gif",
+  "source": "clawd-400",
+  "title": "Deploy rocket",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/181_dev_git_merge.gif",
+  "source": "clawd-400",
+  "title": "Git merge",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/182_dev_git_graph.gif",
+  "source": "clawd-400",
+  "title": "Commit graph",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/183_dev_refactor.gif",
+  "source": "clawd-400",
+  "title": "Refactor indentation",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/184_dev_rubber_duck.gif",
+  "source": "clawd-400",
+  "title": "Rubber duck debugging",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/185_dev_this_is_fine.gif",
+  "source": "clawd-400",
+  "title": "This is fine",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/186_dev_coffee_to_code.gif",
+  "source": "clawd-400",
+  "title": "Coffee in, code out",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/187_dev_keyboard_smash.gif",
+  "source": "clawd-400",
+  "title": "Keyboard smash",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/188_dev_404.gif",
+  "source": "clawd-400",
+  "title": "404 not found",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/189_dev_hourglass.gif",
+  "source": "clawd-400",
+  "title": "Hourglass wait",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/190_dev_thinking.gif",
+  "source": "clawd-400",
+  "title": "Thinking...",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/191_dev_wrench_gear.gif",
+  "source": "clawd-400",
+  "title": "Tool use: wrench",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/192_dev_docs_scroll.gif",
+  "source": "clawd-400",
+  "title": "Endless docs",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/193_dev_lgtm.gif",
+  "source": "clawd-400",
+  "title": "LGTM stamp",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/194_dev_pair_program.gif",
+  "source": "clawd-400",
+  "title": "Pair programming",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/195_dev_red_pen.gif",
+  "source": "clawd-400",
+  "title": "Red-pen review",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/196_dev_ship_it.gif",
+  "source": "clawd-400",
+  "title": "Ship it!",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/197_dev_cloud_upload.gif",
+  "source": "clawd-400",
+  "title": "Cloud upload",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/198_dev_cpu_overheat.gif",
+  "source": "clawd-400",
+  "title": "Overheating CPU",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/199_dev_infinite_loop.gif",
+  "source": "clawd-400",
+  "title": "Infinite loop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/200_dev_todo.gif",
+  "source": "clawd-400",
+  "title": "Todo list",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/201_dev_pomodoro.gif",
+  "source": "clawd-400",
+  "title": "Pomodoro timer",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/202_dev_slide_chart.gif",
+  "source": "clawd-400",
+  "title": "Slide with a bar chart",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/203_dev_inbox_zero.gif",
+  "source": "clawd-400",
+  "title": "Inbox zero",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/204_dev_copy_paste.gif",
+  "source": "clawd-400",
+  "title": "Ctrl+C, Ctrl+V",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/205_dev_task_topple.gif",
+  "source": "clawd-400",
+  "title": "Task pile topples",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/206_dev_battery.gif",
+  "source": "clawd-400",
+  "title": "Low battery, recharge",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/207_dev_wifi_search.gif",
+  "source": "clawd-400",
+  "title": "Hunting for wifi",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/208_dev_matrix.gif",
+  "source": "clawd-400",
+  "title": "Matrix rain",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/209_dev_robot_arm.gif",
+  "source": "clawd-400",
+  "title": "Robot arm",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/210_dev_pixel_editor.gif",
+  "source": "clawd-400",
+  "title": "Pixel art editor",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/211_dev_git_blame.gif",
+  "source": "clawd-400",
+  "title": "Git blame",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/212_dev_semicolon.gif",
+  "source": "clawd-400",
+  "title": "The missing semicolon",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/213_dev_hello_world.gif",
+  "source": "clawd-400",
+  "title": "Hello, World!",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/214_dev_kanban.gif",
+  "source": "clawd-400",
+  "title": "Kanban board",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/215_dev_ctrl_z.gif",
+  "source": "clawd-400",
+  "title": "Ctrl+Z",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/216_dev_key_hop.gif",
+  "source": "clawd-400",
+  "title": "Hopping on giant keys",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/217_dev_cursor_chase.gif",
+  "source": "clawd-400",
+  "title": "Chasing the cursor",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/218_dev_ai_chat.gif",
+  "source": "clawd-400",
+  "title": "Chatting",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/219_dev_pr_merged.gif",
+  "source": "clawd-400",
+  "title": "PR merged",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/220_dev_cable_plug.gif",
+  "source": "clawd-400",
+  "title": "Plugging in the server",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/221_dev_dark_mode.gif",
+  "source": "clawd-400",
+  "title": "Dark mode toggle",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/222_dev_packet_ping.gif",
+  "source": "clawd-400",
+  "title": "Ping, pong",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/223_dev_step_debug.gif",
+  "source": "clawd-400",
+  "title": "Step debugger",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/224_dev_sudo.gif",
+  "source": "clawd-400",
+  "title": "Sudo unlock",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/225_dev_patch_crack.gif",
+  "source": "clawd-400",
+  "title": "Patching a crack",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/226_dev_node_modules.gif",
+  "source": "clawd-400",
+  "title": "Heavy node_modules",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/227_dev_ctrl_s.gif",
+  "source": "clawd-400",
+  "title": "Ctrl+S spam",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/228_dev_contrib_graph.gif",
+  "source": "clawd-400",
+  "title": "Contribution graph",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/229_dev_reboot.gif",
+  "source": "clawd-400",
+  "title": "Reboot",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/230_dev_bsod.gif",
+  "source": "clawd-400",
+  "title": "Blue screen",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/231_dev_drag_drop.gif",
+  "source": "clawd-400",
+  "title": "Drag and drop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/232_dev_zip.gif",
+  "source": "clawd-400",
+  "title": "Zip it up",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/233_sport_bicycle_kick.gif",
+  "source": "clawd-400",
+  "title": "Bicycle kick",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/234_sport_goal_kick.gif",
+  "source": "clawd-400",
+  "title": "Goal kick",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/235_sport_goalie_dive.gif",
+  "source": "clawd-400",
+  "title": "Goalie dive",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/236_sport_crossover.gif",
+  "source": "clawd-400",
+  "title": "Crossover dribble",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/237_sport_dunk.gif",
+  "source": "clawd-400",
+  "title": "Slam dunk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/238_sport_ball_spin.gif",
+  "source": "clawd-400",
+  "title": "Finger ball spin",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/239_sport_tennis_serve.gif",
+  "source": "clawd-400",
+  "title": "Tennis serve",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/240_sport_ping_pong.gif",
+  "source": "clawd-400",
+  "title": "Ping-pong rally",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/241_sport_baseball.gif",
+  "source": "clawd-400",
+  "title": "Home run swing",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/242_sport_bowling.gif",
+  "source": "clawd-400",
+  "title": "Bowling strike",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/243_sport_golf_putt.gif",
+  "source": "clawd-400",
+  "title": "Golf putt",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/244_sport_punch_bag.gif",
+  "source": "clawd-400",
+  "title": "Punching bag",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/245_sport_karate_chop.gif",
+  "source": "clawd-400",
+  "title": "Karate chop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/246_sport_sumo_stomp.gif",
+  "source": "clawd-400",
+  "title": "Sumo stomp",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/247_sport_fencing.gif",
+  "source": "clawd-400",
+  "title": "Fencing lunge",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/248_sport_barbell.gif",
+  "source": "clawd-400",
+  "title": "Clean and jerk",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/249_sport_tire_flip.gif",
+  "source": "clawd-400",
+  "title": "Tire flip",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/250_sport_dumbbell_curl.gif",
+  "source": "clawd-400",
+  "title": "Dumbbell curls",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/251_sport_pushups.gif",
+  "source": "clawd-400",
+  "title": "Push-ups",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/252_sport_squats.gif",
+  "source": "clawd-400",
+  "title": "Piggyback squats",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/253_sport_pullups.gif",
+  "source": "clawd-400",
+  "title": "Pull-ups",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/254_sport_jump_rope.gif",
+  "source": "clawd-400",
+  "title": "Jump rope",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/255_sport_hula_hoop.gif",
+  "source": "clawd-400",
+  "title": "Hula hoop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/256_sport_yoga_tree.gif",
+  "source": "clawd-400",
+  "title": "Yoga tree pose",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/257_sport_jumping_jacks.gif",
+  "source": "clawd-400",
+  "title": "Jumping jacks",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/258_sport_treadmill.gif",
+  "source": "clawd-400",
+  "title": "Treadmill",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/259_sport_jogging.gif",
+  "source": "clawd-400",
+  "title": "Morning jog",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/260_sport_cycling.gif",
+  "source": "clawd-400",
+  "title": "Cycling",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/261_sport_unicycle.gif",
+  "source": "clawd-400",
+  "title": "Unicycle wobble",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/262_sport_kickflip.gif",
+  "source": "clawd-400",
+  "title": "Skateboard kickflip",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/263_sport_swim_laps.gif",
+  "source": "clawd-400",
+  "title": "Swimming laps",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/264_sport_diving_board.gif",
+  "source": "clawd-400",
+  "title": "High dive",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/265_sport_archery.gif",
+  "source": "clawd-400",
+  "title": "Archery bullseye",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/266_sport_ballet.gif",
+  "source": "clawd-400",
+  "title": "Ballet pirouette",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/267_sport_headspin.gif",
+  "source": "clawd-400",
+  "title": "Breakdance headspin",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/268_sport_cartwheel.gif",
+  "source": "clawd-400",
+  "title": "Cartwheels",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/269_sport_trampoline.gif",
+  "source": "clawd-400",
+  "title": "Trampoline flip",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/270_sport_parkour.gif",
+  "source": "clawd-400",
+  "title": "Parkour vault",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/271_sport_juggling.gif",
+  "source": "clawd-400",
+  "title": "Juggling",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/272_sport_pogo.gif",
+  "source": "clawd-400",
+  "title": "Pogo stick",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/273_sport_roller_skates.gif",
+  "source": "clawd-400",
+  "title": "Wobbly roller skates",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/274_sport_kayak.gif",
+  "source": "clawd-400",
+  "title": "Kayaking",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/275_sport_finish_line.gif",
+  "source": "clawd-400",
+  "title": "Finish line",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/276_sport_podium.gif",
+  "source": "clawd-400",
+  "title": "Top of the podium",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/277_sport_rowing_machine.gif",
+  "source": "clawd-400",
+  "title": "Rowing machine",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/278_sport_pom_poms.gif",
+  "source": "clawd-400",
+  "title": "Cheer pom-poms",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/279_sport_tug_of_war.gif",
+  "source": "clawd-400",
+  "title": "Tug of war",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/280_sport_limbo.gif",
+  "source": "clawd-400",
+  "title": "Limbo",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/281_sport_banana_slip.gif",
+  "source": "clawd-400",
+  "title": "Banana peel slip",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/282_sport_wall_bonk.gif",
+  "source": "clawd-400",
+  "title": "Bonk into a wall",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/283_sport_sprint_start.gif",
+  "source": "clawd-400",
+  "title": "Sprint start",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/284_sport_high_jump.gif",
+  "source": "clawd-400",
+  "title": "High jump flop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/285_sport_frisbee.gif",
+  "source": "clawd-400",
+  "title": "Frisbee catch",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/286_sport_dodgeball.gif",
+  "source": "clawd-400",
+  "title": "Dodgeball",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/287_sport_rope_climb.gif",
+  "source": "clawd-400",
+  "title": "Rope climb to the bell",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/288_sport_splits.gif",
+  "source": "clawd-400",
+  "title": "The splits",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/289_sport_sack_race.gif",
+  "source": "clawd-400",
+  "title": "Sack race",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/290_sport_warmup.gif",
+  "source": "clawd-400",
+  "title": "Warm-up stretches",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/291_sport_hurdles.gif",
+  "source": "clawd-400",
+  "title": "Hurdles",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/292_sport_shot_put.gif",
+  "source": "clawd-400",
+  "title": "Shot put",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/293_cos_wizard_spell.gif",
+  "source": "clawd-400",
+  "title": "Wizard star spell",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/294_cos_wizard_staff.gif",
+  "source": "clawd-400",
+  "title": "Wizard staff levitation",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/295_cos_knight_shield.gif",
+  "source": "clawd-400",
+  "title": "Knight shield block",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/296_cos_knight_horse.gif",
+  "source": "clawd-400",
+  "title": "Hobby-horse knight",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/297_cos_pirate_spyglass.gif",
+  "source": "clawd-400",
+  "title": "Pirate spyglass",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/298_cos_pirate_treasure.gif",
+  "source": "clawd-400",
+  "title": "Digging up treasure",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/299_cos_ninja_star.gif",
+  "source": "clawd-400",
+  "title": "Ninja star and vanish",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/300_cos_ninja_dash.gif",
+  "source": "clawd-400",
+  "title": "Ninja dash",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/301_cos_hero_fly.gif",
+  "source": "clawd-400",
+  "title": "Superhero flight",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/302_cos_hero_change.gif",
+  "source": "clawd-400",
+  "title": "Booth quick change",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/303_cos_royal_wave.gif",
+  "source": "clawd-400",
+  "title": "Royal parade wave",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/304_cos_royal_knighting.gif",
+  "source": "clawd-400",
+  "title": "Knighting ceremony",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/305_cos_detective_trail.gif",
+  "source": "clawd-400",
+  "title": "Detective on the trail",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/306_cos_spy_sneak.gif",
+  "source": "clawd-400",
+  "title": "Newspaper spy",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/307_cos_cowboy_lasso.gif",
+  "source": "clawd-400",
+  "title": "Cowboy lasso throw",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/308_cos_cowboy_tumbleweed.gif",
+  "source": "clawd-400",
+  "title": "Sheriff and tumbleweed",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/309_cos_firefighter_hose.gif",
+  "source": "clawd-400",
+  "title": "Firefighter hose",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/310_cos_doctor_stethoscope.gif",
+  "source": "clawd-400",
+  "title": "Doctor checkup",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/311_cos_scarecrow.gif",
+  "source": "clawd-400",
+  "title": "Scarecrow and crows",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/312_cos_scientist_potion.gif",
+  "source": "clawd-400",
+  "title": "Potion goes poof",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/313_cos_mad_lightning.gif",
+  "source": "clawd-400",
+  "title": "Mad-scientist lightning",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/314_cos_robot_beep.gif",
+  "source": "clawd-400",
+  "title": "Robot costume dance",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/315_cos_box_robot.gif",
+  "source": "clawd-400",
+  "title": "Cardboard box robot",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/316_cos_dino_roar.gif",
+  "source": "clawd-400",
+  "title": "Dino hoodie RAWR",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/317_cos_bunny_hop.gif",
+  "source": "clawd-400",
+  "title": "Bunny-ear hops",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/318_cos_cat_purr.gif",
+  "source": "clawd-400",
+  "title": "Cat ears purring",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/319_cos_frog_tongue.gif",
+  "source": "clawd-400",
+  "title": "Frog hat catches a fly",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/320_cos_viking_horn.gif",
+  "source": "clawd-400",
+  "title": "Viking horn blast",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/321_cos_magician_hat.gif",
+  "source": "clawd-400",
+  "title": "Mini out of the hat",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/322_cos_magician_cards.gif",
+  "source": "clawd-400",
+  "title": "Card spring flourish",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/323_cos_mermaid_splash.gif",
+  "source": "clawd-400",
+  "title": "Mermaid leap",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/324_cos_angel_flutter.gif",
+  "source": "clawd-400",
+  "title": "Angel wings flutter",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/325_cos_devil_fork.gif",
+  "source": "clawd-400",
+  "title": "Little devil pops a balloon",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/326_cos_alien_ufo.gif",
+  "source": "clawd-400",
+  "title": "UFO tractor beam",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/327_cos_sailor_row.gif",
+  "source": "clawd-400",
+  "title": "Sailor rowing",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/328_cos_puppeteer.gif",
+  "source": "clawd-400",
+  "title": "Marionette puppeteer",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/329_cos_mail_delivery.gif",
+  "source": "clawd-400",
+  "title": "Mail delivery",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/330_cos_conductor_baton.gif",
+  "source": "clawd-400",
+  "title": "Conductor 4/4 beat",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/331_cos_sword_slash.gif",
+  "source": "clawd-400",
+  "title": "Swordsman apple slice",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/332_cos_beekeeper.gif",
+  "source": "clawd-400",
+  "title": "Beekeeper and bees",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/333_cos_lifeguard_ring.gif",
+  "source": "clawd-400",
+  "title": "Lifeguard ring toss",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/334_cos_mime_box.gif",
+  "source": "clawd-400",
+  "title": "Mime in an invisible box",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/335_cos_mech_pilot.gif",
+  "source": "clawd-400",
+  "title": "Tiny mech pilot",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/336_cos_time_travel.gif",
+  "source": "clawd-400",
+  "title": "Time traveller hat jumps",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/337_cos_diver_helmet.gif",
+  "source": "clawd-400",
+  "title": "Brass-helmet diver",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/338_cos_explorer_map.gif",
+  "source": "clawd-400",
+  "title": "Explorer reads the map",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/339_cos_crossing_guard.gif",
+  "source": "clawd-400",
+  "title": "Crossing guard",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/340_cos_jester_ball.gif",
+  "source": "clawd-400",
+  "title": "Jester on a ball",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/341_cos_princess_twirl.gif",
+  "source": "clawd-400",
+  "title": "Princess gown twirl",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/342_cos_ringmaster_hoop.gif",
+  "source": "clawd-400",
+  "title": "Ringmaster hoop jump",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/343_cos_genie_lamp.gif",
+  "source": "clawd-400",
+  "title": "Genie from the lamp",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/344_cos_dragon_fire.gif",
+  "source": "clawd-400",
+  "title": "Dragon costume fire",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/345_cos_pilot_banner.gif",
+  "source": "clawd-400",
+  "title": "Pilot towing a banner",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/346_cos_teacher_chalk.gif",
+  "source": "clawd-400",
+  "title": "Teacher at the chalkboard",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/347_cos_lumberjack_chop.gif",
+  "source": "clawd-400",
+  "title": "Lumberjack log split",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/348_cos_miner_lamp.gif",
+  "source": "clawd-400",
+  "title": "Miner finds a gem",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/349_sea_pumpkin_carve.gif",
+  "source": "clawd-400",
+  "title": "Carving a jack-o'-lantern",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/350_sea_ghost_sheet.gif",
+  "source": "clawd-400",
+  "title": "Bedsheet ghost",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/351_sea_trick_treat.gif",
+  "source": "clawd-400",
+  "title": "Trick-or-treat haul",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/352_sea_witch_broom.gif",
+  "source": "clawd-400",
+  "title": "Witch on a broom",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/353_sea_mummy_wrap.gif",
+  "source": "clawd-400",
+  "title": "Mummy wrap",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/354_sea_vampire_cape.gif",
+  "source": "clawd-400",
+  "title": "Vampire cape swish",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/355_sea_skeleton_dance.gif",
+  "source": "clawd-400",
+  "title": "Dancing with a skeleton",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/356_sea_bats_circle.gif",
+  "source": "clawd-400",
+  "title": "Bats circling",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/357_sea_tree_star.gif",
+  "source": "clawd-400",
+  "title": "Star on the tree",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/358_sea_snowman_build.gif",
+  "source": "clawd-400",
+  "title": "Building a snowman",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/359_sea_santa_sack.gif",
+  "source": "clawd-400",
+  "title": "Santa's sack",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/360_sea_reindeer_bells.gif",
+  "source": "clawd-400",
+  "title": "Reindeer jingle bells",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/361_sea_fireplace.gif",
+  "source": "clawd-400",
+  "title": "Stockings by the fire",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/362_sea_gingerbread_chase.gif",
+  "source": "clawd-400",
+  "title": "Gingerbread chase",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/363_sea_gift_unwrap.gif",
+  "source": "clawd-400",
+  "title": "Unwrapping a gift",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/364_sea_snow_globe.gif",
+  "source": "clawd-400",
+  "title": "Shaken snow globe",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/365_sea_countdown.gif",
+  "source": "clawd-400",
+  "title": "New Year countdown",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/366_sea_fireworks_watch.gif",
+  "source": "clawd-400",
+  "title": "Watching fireworks",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/367_sea_party_popper.gif",
+  "source": "clawd-400",
+  "title": "Party popper",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/368_sea_sparkler_heart.gif",
+  "source": "clawd-400",
+  "title": "Sparkler heart",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/369_sea_red_envelope.gif",
+  "source": "clawd-400",
+  "title": "Red envelope",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/370_sea_sky_lantern.gif",
+  "source": "clawd-400",
+  "title": "Releasing a sky lantern",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/371_sea_firecracker.gif",
+  "source": "clawd-400",
+  "title": "Firecracker string",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/372_sea_lion_dance.gif",
+  "source": "clawd-400",
+  "title": "Lion dance",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/373_sea_fu_upside.gif",
+  "source": "clawd-400",
+  "title": "Fu turned upside down",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/374_sea_mooncake_moon.gif",
+  "source": "clawd-400",
+  "title": "Mooncake under the moon",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/375_sea_dragon_boat.gif",
+  "source": "clawd-400",
+  "title": "Dragon boat race",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/376_sea_valentine_balloon.gif",
+  "source": "clawd-400",
+  "title": "Heart balloon lift",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/377_sea_easter_hunt.gif",
+  "source": "clawd-400",
+  "title": "Easter egg hunt",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/378_sea_birthday_candles.gif",
+  "source": "clawd-400",
+  "title": "Blowing out candles",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/379_sea_umbrella_rain.gif",
+  "source": "clawd-400",
+  "title": "Umbrella in the rain",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/380_sea_puddle_jump.gif",
+  "source": "clawd-400",
+  "title": "Puddle jump",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/381_sea_thunderstorm.gif",
+  "source": "clawd-400",
+  "title": "Thunderstorm scare",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/382_sea_rainbow.gif",
+  "source": "clawd-400",
+  "title": "Rainbow after rain",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/383_sea_snow_angel.gif",
+  "source": "clawd-400",
+  "title": "Snow angel",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/384_sea_windy.gif",
+  "source": "clawd-400",
+  "title": "Blown by the wind",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/385_sea_sandcastle.gif",
+  "source": "clawd-400",
+  "title": "Sandcastle vs. the wave",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/386_sea_leaf_pile.gif",
+  "source": "clawd-400",
+  "title": "Leaf pile dive",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/387_sea_butterfly_chase.gif",
+  "source": "clawd-400",
+  "title": "Chasing a butterfly",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/388_sea_fireflies.gif",
+  "source": "clawd-400",
+  "title": "Fireflies at night",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/389_sea_telescope.gif",
+  "source": "clawd-400",
+  "title": "Stargazing telescope",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/390_sea_day_night.gif",
+  "source": "clawd-400",
+  "title": "Sunrise to moonrise",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/391_sea_fog.gif",
+  "source": "clawd-400",
+  "title": "Lost in the fog",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/392_sea_hail.gif",
+  "source": "clawd-400",
+  "title": "Hail on a bucket",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/393_sea_tornado.gif",
+  "source": "clawd-400",
+  "title": "Caught in a tornado",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/394_sea_ice_skate.gif",
+  "source": "clawd-400",
+  "title": "Ice skating",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/395_sea_sledding.gif",
+  "source": "clawd-400",
+  "title": "Sledding downhill",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/396_sea_hot_cocoa.gif",
+  "source": "clawd-400",
+  "title": "Cocoa by the snowy window",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/397_sea_snowball_fight.gif",
+  "source": "clawd-400",
+  "title": "Snowball fight",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/398_sea_rake_leaves.gif",
+  "source": "clawd-400",
+  "title": "Raking leaves",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/399_sea_dandelion.gif",
+  "source": "clawd-400",
+  "title": "Dandelion wish",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawd-400/400_sea_heatwave.gif",
+  "source": "clawd-400",
+  "title": "Heatwave fan & ice pop",
+  "author": "风花叶 (khiqwq)"
+ },
+ {
+  "file": "clawdmoji/clawd_emoji.png",
+  "source": "clawdmoji",
+  "title": "Original Clawdster",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_emoji_tight.png",
+  "source": "clawdmoji",
+  "title": "Original Clawdster (clawd_emoji_tight)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_fire.gif",
+  "source": "clawdmoji",
+  "title": "This is Clawd",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_fine.png",
+  "source": "clawdmoji",
+  "title": "This is Clawd (clawd_fine)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_fire_still.png",
+  "source": "clawdmoji",
+  "title": "This is Clawd (clawd_fire_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_rain.gif",
+  "source": "clawdmoji",
+  "title": "London Clawd",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_rain_still.png",
+  "source": "clawdmoji",
+  "title": "London Clawd (clawd_rain_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_surf.gif",
+  "source": "clawdmoji",
+  "title": "Clawd Surfing",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_surf_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd Surfing (clawd_surf_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_mariachi.gif",
+  "source": "clawdmoji",
+  "title": "Mariachlawd",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_mariachi_still.png",
+  "source": "clawdmoji",
+  "title": "Mariachlawd (clawd_mariachi_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_bugcatcher.gif",
+  "source": "clawdmoji",
+  "title": "Bug Claught",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_bugcatcher_still.png",
+  "source": "clawdmoji",
+  "title": "Bug Claught (clawd_bugcatcher_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_robinhood.gif",
+  "source": "clawdmoji",
+  "title": "Clawdin Hood",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_robinhood_still.png",
+  "source": "clawdmoji",
+  "title": "Clawdin Hood (clawd_robinhood_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_dealwithit.gif",
+  "source": "clawdmoji",
+  "title": "Clawd Life",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_dealwithit_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd Life (clawd_dealwithit_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_notclawd.gif",
+  "source": "clawdmoji",
+  "title": "Definitely Not Clawd",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_notclawd_still.png",
+  "source": "clawdmoji",
+  "title": "Definitely Not Clawd (clawd_notclawd_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_downunder.gif",
+  "source": "clawdmoji",
+  "title": "Clawd from Down Under",
+  "author": "victor-bajanov"
+ },
+ {
+  "file": "clawdmoji/clawd_downunder_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd from Down Under (clawd_downunder_still)",
+  "author": "victor-bajanov"
+ },
+ {
+  "file": "clawdmoji/clawd_corkhat.gif",
+  "source": "clawdmoji",
+  "title": "Cork Hat Clawd",
+  "author": "victor-bajanov"
+ },
+ {
+  "file": "clawdmoji/clawd_corkhat_still.png",
+  "source": "clawdmoji",
+  "title": "Cork Hat Clawd (clawd_corkhat_still)",
+  "author": "victor-bajanov"
+ },
+ {
+  "file": "clawdmoji/clawd_barbie.gif",
+  "source": "clawdmoji",
+  "title": "Clawd on the Barbie",
+  "author": "victor-bajanov"
+ },
+ {
+  "file": "clawdmoji/clawd_barbie_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd on the Barbie (clawd_barbie_still)",
+  "author": "victor-bajanov"
+ },
+ {
+  "file": "clawdmoji/clawd_moonlight.gif",
+  "source": "clawdmoji",
+  "title": "Moonlit Clawd",
+  "author": "Nitjsefnie"
+ },
+ {
+  "file": "clawdmoji/clawd_moonlight_still.png",
+  "source": "clawdmoji",
+  "title": "Moonlit Clawd (clawd_moonlight_still)",
+  "author": "Nitjsefnie"
+ },
+ {
+  "file": "clawdmoji/clawd_love.gif",
+  "source": "clawdmoji",
+  "title": "Clawd Love",
+  "author": "Nitjsefnie"
+ },
+ {
+  "file": "clawdmoji/clawd_love_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd Love (clawd_love_still)",
+  "author": "Nitjsefnie"
+ },
+ {
+  "file": "clawdmoji/clawd_mad.gif",
+  "source": "clawdmoji",
+  "title": "Mad Clawd",
+  "author": "Nitjsefnie"
+ },
+ {
+  "file": "clawdmoji/clawd_mad_still.png",
+  "source": "clawdmoji",
+  "title": "Mad Clawd (clawd_mad_still)",
+  "author": "Nitjsefnie"
+ },
+ {
+  "file": "clawdmoji/clawd_9000.gif",
+  "source": "clawdmoji",
+  "title": "Clawd 9000",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_9000_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd 9000 (clawd_9000_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_clown.gif",
+  "source": "clawdmoji",
+  "title": "Clawn",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_clown_still.png",
+  "source": "clawdmoji",
+  "title": "Clawn (clawd_clown_still)",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_melting.gif",
+  "source": "clawdmoji",
+  "title": "Melting Clawd",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_melting_still.png",
+  "source": "clawdmoji",
+  "title": "Melting Clawd (clawd_melting_still)",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_sushi.gif",
+  "source": "clawdmoji",
+  "title": "Clawd Nigiri",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_sushi_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd Nigiri (clawd_sushi_still)",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_detective.gif",
+  "source": "clawdmoji",
+  "title": "Clawdlock Holmes",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_detective_still.png",
+  "source": "clawdmoji",
+  "title": "Clawdlock Holmes (clawd_detective_still)",
+  "author": "aelliott-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_santa.gif",
+  "source": "clawdmoji",
+  "title": "Santa Clawd",
+  "author": "martina-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_santa_still.png",
+  "source": "clawdmoji",
+  "title": "Santa Clawd (clawd_santa_still)",
+  "author": "martina-sol"
+ },
+ {
+  "file": "clawdmoji/clawd_unclesam.gif",
+  "source": "clawdmoji",
+  "title": "Uncle Clawd",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_unclesam_still.png",
+  "source": "clawdmoji",
+  "title": "Uncle Clawd (clawd_unclesam_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_birthday.gif",
+  "source": "clawdmoji",
+  "title": "Wish Upon a Clawd",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_birthday_still.png",
+  "source": "clawdmoji",
+  "title": "Wish Upon a Clawd (clawd_birthday_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_cakeaboo.gif",
+  "source": "clawdmoji",
+  "title": "Clawd Cake-a-Boo",
+  "author": "afspies"
+ },
+ {
+  "file": "clawdmoji/clawd_cakeaboo_still.png",
+  "source": "clawdmoji",
+  "title": "Clawd Cake-a-Boo (clawd_cakeaboo_still)",
+  "author": "afspies"
+ },
+ {
+  "file": "clawd-pet/clawd-200.svg",
+  "source": "clawd-pet",
+  "title": "200",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-201.svg",
+  "source": "clawd-pet",
+  "title": "201",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-204.svg",
+  "source": "clawd-pet",
+  "title": "204",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-301.svg",
+  "source": "clawd-pet",
+  "title": "301",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-302.svg",
+  "source": "clawd-pet",
+  "title": "302",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-304.svg",
+  "source": "clawd-pet",
+  "title": "304",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-400.svg",
+  "source": "clawd-pet",
+  "title": "400",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-401.svg",
+  "source": "clawd-pet",
+  "title": "401",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-402.svg",
+  "source": "clawd-pet",
+  "title": "402",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-403.svg",
+  "source": "clawd-pet",
+  "title": "403",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-404.svg",
+  "source": "clawd-pet",
+  "title": "404",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-408.svg",
+  "source": "clawd-pet",
+  "title": "408",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-409.svg",
+  "source": "clawd-pet",
+  "title": "409",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-410.svg",
+  "source": "clawd-pet",
+  "title": "410",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-418.svg",
+  "source": "clawd-pet",
+  "title": "418",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-422.svg",
+  "source": "clawd-pet",
+  "title": "422",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-429.svg",
+  "source": "clawd-pet",
+  "title": "429",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-451.svg",
+  "source": "clawd-pet",
+  "title": "451",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-500.svg",
+  "source": "clawd-pet",
+  "title": "500",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-502.svg",
+  "source": "clawd-pet",
+  "title": "502",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-503.svg",
+  "source": "clawd-pet",
+  "title": "503",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-504.svg",
+  "source": "clawd-pet",
+  "title": "504",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-angry.svg",
+  "source": "clawd-pet",
+  "title": "angry",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-astronaut.svg",
+  "source": "clawd-pet",
+  "title": "astronaut",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-autumn.svg",
+  "source": "clawd-pet",
+  "title": "autumn",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-battery-low.svg",
+  "source": "clawd-pet",
+  "title": "battery low",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-birthday.svg",
+  "source": "clawd-pet",
+  "title": "birthday",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-bored.svg",
+  "source": "clawd-pet",
+  "title": "bored",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-bowling.svg",
+  "source": "clawd-pet",
+  "title": "bowling",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-camping.svg",
+  "source": "clawd-pet",
+  "title": "camping",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-celebrating.svg",
+  "source": "clawd-pet",
+  "title": "celebrating",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-charging.svg",
+  "source": "clawd-pet",
+  "title": "charging",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-chef.svg",
+  "source": "clawd-pet",
+  "title": "chef",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-christmas.svg",
+  "source": "clawd-pet",
+  "title": "christmas",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-clapping.svg",
+  "source": "clawd-pet",
+  "title": "clapping",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-climbing.svg",
+  "source": "clawd-pet",
+  "title": "climbing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-coding.svg",
+  "source": "clawd-pet",
+  "title": "coding",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-coffee.svg",
+  "source": "clawd-pet",
+  "title": "coffee",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-confused.svg",
+  "source": "clawd-pet",
+  "title": "confused",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-construction.svg",
+  "source": "clawd-pet",
+  "title": "construction",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-cool.svg",
+  "source": "clawd-pet",
+  "title": "cool",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-crab-walking.svg",
+  "source": "clawd-pet",
+  "title": "crab walking",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-crafting.svg",
+  "source": "clawd-pet",
+  "title": "crafting",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-crying.svg",
+  "source": "clawd-pet",
+  "title": "crying",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-dancing.svg",
+  "source": "clawd-pet",
+  "title": "dancing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-detective.svg",
+  "source": "clawd-pet",
+  "title": "detective",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-disconnected.svg",
+  "source": "clawd-pet",
+  "title": "disconnected",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-dizzy.svg",
+  "source": "clawd-pet",
+  "title": "dizzy",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-dj.svg",
+  "source": "clawd-pet",
+  "title": "dj",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-downloading.svg",
+  "source": "clawd-pet",
+  "title": "downloading",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-driving.svg",
+  "source": "clawd-pet",
+  "title": "driving",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-drumming.svg",
+  "source": "clawd-pet",
+  "title": "drumming",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-eating.svg",
+  "source": "clawd-pet",
+  "title": "eating",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-embarrassed.svg",
+  "source": "clawd-pet",
+  "title": "embarrassed",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-empty.svg",
+  "source": "clawd-pet",
+  "title": "empty",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-error.svg",
+  "source": "clawd-pet",
+  "title": "error",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-evil.svg",
+  "source": "clawd-pet",
+  "title": "evil",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-facepalm.svg",
+  "source": "clawd-pet",
+  "title": "facepalm",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-fire.svg",
+  "source": "clawd-pet",
+  "title": "fire",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-fishing.svg",
+  "source": "clawd-pet",
+  "title": "fishing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-flexing.svg",
+  "source": "clawd-pet",
+  "title": "flexing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-flying.svg",
+  "source": "clawd-pet",
+  "title": "flying",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-gaming.svg",
+  "source": "clawd-pet",
+  "title": "gaming",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-gardening.svg",
+  "source": "clawd-pet",
+  "title": "gardening",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-gift.svg",
+  "source": "clawd-pet",
+  "title": "gift",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-going-away.svg",
+  "source": "clawd-pet",
+  "title": "going away",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-grumpy.svg",
+  "source": "clawd-pet",
+  "title": "grumpy",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-halloween.svg",
+  "source": "clawd-pet",
+  "title": "halloween",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-hallucinating.svg",
+  "source": "clawd-pet",
+  "title": "hallucinating",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-happy.svg",
+  "source": "clawd-pet",
+  "title": "happy",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-hopeful.svg",
+  "source": "clawd-pet",
+  "title": "hopeful",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-ice-cream.svg",
+  "source": "clawd-pet",
+  "title": "ice cream",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-idea.svg",
+  "source": "clawd-pet",
+  "title": "idea",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-idle-living.svg",
+  "source": "clawd-pet",
+  "title": "idle living",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-jealous.svg",
+  "source": "clawd-pet",
+  "title": "jealous",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-king.svg",
+  "source": "clawd-pet",
+  "title": "king",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-laughing.svg",
+  "source": "clawd-pet",
+  "title": "laughing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-lifting.svg",
+  "source": "clawd-pet",
+  "title": "lifting",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-loading.svg",
+  "source": "clawd-pet",
+  "title": "loading",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-locked.svg",
+  "source": "clawd-pet",
+  "title": "locked",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-love.svg",
+  "source": "clawd-pet",
+  "title": "love",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-magic.svg",
+  "source": "clawd-pet",
+  "title": "magic",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-mail.svg",
+  "source": "clawd-pet",
+  "title": "mail",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-meditating.svg",
+  "source": "clawd-pet",
+  "title": "meditating",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-mindblown.svg",
+  "source": "clawd-pet",
+  "title": "mindblown",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-money.svg",
+  "source": "clawd-pet",
+  "title": "money",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-music.svg",
+  "source": "clawd-pet",
+  "title": "music",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-new-year.svg",
+  "source": "clawd-pet",
+  "title": "new year",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-ninja.svg",
+  "source": "clawd-pet",
+  "title": "ninja",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-notification.svg",
+  "source": "clawd-pet",
+  "title": "notification",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-painting.svg",
+  "source": "clawd-pet",
+  "title": "painting",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-peeking.svg",
+  "source": "clawd-pet",
+  "title": "peeking",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-photography.svg",
+  "source": "clawd-pet",
+  "title": "photography",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-pirate.svg",
+  "source": "clawd-pet",
+  "title": "pirate",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-podcast.svg",
+  "source": "clawd-pet",
+  "title": "podcast",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-praying.svg",
+  "source": "clawd-pet",
+  "title": "praying",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-rainbow.svg",
+  "source": "clawd-pet",
+  "title": "rainbow",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-reading.svg",
+  "source": "clawd-pet",
+  "title": "reading",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-rocket.svg",
+  "source": "clawd-pet",
+  "title": "rocket",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-running.svg",
+  "source": "clawd-pet",
+  "title": "running",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-sad.svg",
+  "source": "clawd-pet",
+  "title": "sad",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-scared.svg",
+  "source": "clawd-pet",
+  "title": "scared",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-searching.svg",
+  "source": "clawd-pet",
+  "title": "searching",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-security.svg",
+  "source": "clawd-pet",
+  "title": "security",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-shipping.svg",
+  "source": "clawd-pet",
+  "title": "shipping",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-shrug.svg",
+  "source": "clawd-pet",
+  "title": "shrug",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-sick.svg",
+  "source": "clawd-pet",
+  "title": "sick",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-singing.svg",
+  "source": "clawd-pet",
+  "title": "singing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-skateboard.svg",
+  "source": "clawd-pet",
+  "title": "skateboard",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-skeptical.svg",
+  "source": "clawd-pet",
+  "title": "skeptical",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-sleeping.svg",
+  "source": "clawd-pet",
+  "title": "sleeping",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-smile.svg",
+  "source": "clawd-pet",
+  "title": "smile",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-snow.svg",
+  "source": "clawd-pet",
+  "title": "snow",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-spring.svg",
+  "source": "clawd-pet",
+  "title": "spring",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-star.svg",
+  "source": "clawd-pet",
+  "title": "star",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-static-base.svg",
+  "source": "clawd-pet",
+  "title": "static base",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-studying.svg",
+  "source": "clawd-pet",
+  "title": "studying",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-success.svg",
+  "source": "clawd-pet",
+  "title": "success",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-summer.svg",
+  "source": "clawd-pet",
+  "title": "summer",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-superhero.svg",
+  "source": "clawd-pet",
+  "title": "superhero",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-surfing.svg",
+  "source": "clawd-pet",
+  "title": "surfing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-surprised.svg",
+  "source": "clawd-pet",
+  "title": "surprised",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-swimming.svg",
+  "source": "clawd-pet",
+  "title": "swimming",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-telescope.svg",
+  "source": "clawd-pet",
+  "title": "telescope",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-thanksgiving.svg",
+  "source": "clawd-pet",
+  "title": "thanksgiving",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-time-travel.svg",
+  "source": "clawd-pet",
+  "title": "time travel",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-trophy.svg",
+  "source": "clawd-pet",
+  "title": "trophy",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-umbrella.svg",
+  "source": "clawd-pet",
+  "title": "umbrella",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-uploading.svg",
+  "source": "clawd-pet",
+  "title": "uploading",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-valentine.svg",
+  "source": "clawd-pet",
+  "title": "valentine",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-warning.svg",
+  "source": "clawd-pet",
+  "title": "warning",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-waving.svg",
+  "source": "clawd-pet",
+  "title": "waving",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-winter.svg",
+  "source": "clawd-pet",
+  "title": "winter",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-awaiting-approval.svg",
+  "source": "clawd-pet",
+  "title": "working awaiting approval",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-beacon.svg",
+  "source": "clawd-pet",
+  "title": "working beacon",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-building.svg",
+  "source": "clawd-pet",
+  "title": "working building",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-carrying.svg",
+  "source": "clawd-pet",
+  "title": "working carrying",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-conducting.svg",
+  "source": "clawd-pet",
+  "title": "working conducting",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-confused.svg",
+  "source": "clawd-pet",
+  "title": "working confused",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-context-full.svg",
+  "source": "clawd-pet",
+  "title": "working context full",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-debugger.svg",
+  "source": "clawd-pet",
+  "title": "working debugger",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-deploying.svg",
+  "source": "clawd-pet",
+  "title": "working deploying",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-firefighting.svg",
+  "source": "clawd-pet",
+  "title": "working firefighting",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-juggling.svg",
+  "source": "clawd-pet",
+  "title": "working juggling",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-meeting.svg",
+  "source": "clawd-pet",
+  "title": "working meeting",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-merging.svg",
+  "source": "clawd-pet",
+  "title": "working merging",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-oncall.svg",
+  "source": "clawd-pet",
+  "title": "working oncall",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-overheated.svg",
+  "source": "clawd-pet",
+  "title": "working overheated",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-pairing.svg",
+  "source": "clawd-pet",
+  "title": "working pairing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-planning.svg",
+  "source": "clawd-pet",
+  "title": "working planning",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-pushing.svg",
+  "source": "clawd-pet",
+  "title": "working pushing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-reviewing.svg",
+  "source": "clawd-pet",
+  "title": "working reviewing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-rollback.svg",
+  "source": "clawd-pet",
+  "title": "working rollback",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-rubber-duck.svg",
+  "source": "clawd-pet",
+  "title": "working rubber duck",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-streaming.svg",
+  "source": "clawd-pet",
+  "title": "working streaming",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-subagents.svg",
+  "source": "clawd-pet",
+  "title": "working subagents",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-sweeping.svg",
+  "source": "clawd-pet",
+  "title": "working sweeping",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-testing.svg",
+  "source": "clawd-pet",
+  "title": "working testing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-thinking.svg",
+  "source": "clawd-pet",
+  "title": "working thinking",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-tool-calling.svg",
+  "source": "clawd-pet",
+  "title": "working tool calling",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-typing.svg",
+  "source": "clawd-pet",
+  "title": "working typing",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-working-wizard.svg",
+  "source": "clawd-pet",
+  "title": "working wizard",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-yawning.svg",
+  "source": "clawd-pet",
+  "title": "yawning",
+  "author": "Abderrahim GHAZALI"
+ },
+ {
+  "file": "clawd-pet/clawd-yoga.svg",
+  "source": "clawd-pet",
+  "title": "yoga",
+  "author": "Abderrahim GHAZALI"
+ }
+]
